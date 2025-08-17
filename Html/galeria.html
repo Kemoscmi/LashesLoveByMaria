@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería | Lashes Love by María</title>
+  
+  <!-- Estilos y fuentes -->
+  <link rel="stylesheet" href="../css/galeria.css" />
+    <link rel="stylesheet" href="../css/estilos.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light lashes-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand-tag d-flex align-items-center gap-2" href="index.html">
+      <img src="../img/logo.png" alt="Logo" class="logo-img"/>
+      <span class="brand-text">Lashes <span class="brand-accent">Love</span></span>
+    </a>
+
+    <button class="navbar-toggler shadow-none border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu"
+            aria-expanded="false" aria-label="Menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="servicios.html">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="galeria.html">Galería</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="acerca.html">Acerca</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="ubicacion.html">Ubicación</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="autor.html">Autor</a></li>
+
+
+<!-- Idioma (dropdown Bootstrap) -->
+<li class="nav-item dropdown language-menu ms-2">
+  <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button"
+     data-bs-toggle="dropdown" aria-expanded="false" title="Cambiar idioma">
+    <span class="me-1">Idioma:</span>
+    <span id="langCurrent">Español</span>
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown" style="min-width: 180px;">
+    <li><a class="dropdown-item" href="#" data-lang="es">🇪🇸 Español</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="en">🇬🇧 English</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="fr">🇫🇷 Français</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="de">🇩🇪 Deutsch</a></li>
+  </ul>
+</li>
+</nav>
+
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+
+  <!-- Título de galería -->
+  <h2 class="titulo-seccion text-center">Galería de Lashes Love</h2>
+
+<!-- Galería (masonry suave) -->
+<div class="gallery-grid mb-5" id="galleryGrid">
+  <figure class="gallery-item">
+    <img src="../img/Galeria1.jpg" alt="Extensión clásica — antes/después"
+         loading="lazy" data-index="0"
+         data-caption="Mirada fresca y natural, con un acabado delicado que realza la belleza de las pestañas sin perder sutileza.">
+    <div class="overlay"><i class="bi bi-arrows-fullscreen"></i></div>
+  </figure>
+
+  <figure class="gallery-item">
+    <img src="../img/Galeria2.jpg" alt="Volumen ruso — diseño completo"
+         loading="lazy" data-index="1"
+         data-caption="Extensiones de volumen suave que aportan densidad y profundidad, logrando un estilo llamativo y elegante.">
+    <div class="overlay"><i class="bi bi-arrows-fullscreen"></i></div>
+  </figure>
+
+  <figure class="gallery-item">
+    <img src="../img/Galeria3.jpg" alt="Lash lift — curvatura saludable"
+         loading="lazy" data-index="2"
+         data-caption="Pestañas largas y definidas que resaltan la forma de los ojos, perfectas para un look femenino y sofisticado.">
+    <div class="overlay"><i class="bi bi-arrows-fullscreen"></i></div>
+  </figure>
+
+  <figure class="gallery-item">
+    <img src="../img/Galeria4.jpg" alt="Detalle de acabado"
+         loading="lazy" data-index="3"
+         data-caption="Detalle de acabado en volumen medio y definición.">
+    <div class="overlay"><i class="bi bi-arrows-fullscreen"></i></div>
+  </figure>
+
+  <figure class="gallery-item">
+    <img src="../img/Galeria5.jpg" alt="Volumen medio — natural"
+         loading="lazy" data-index="4"
+         data-caption="Pestañas largas y definidas que resaltan la forma de los ojos, perfectas para un look femenino y sofisticado.">
+    <div class="overlay"><i class="bi bi-arrows-fullscreen"></i></div>
+  </figure>
+
+  <figure class="gallery-item">
+    <img src="../img/Galeria6.jpg" alt="Resultado final"
+         loading="lazy" data-index="5"
+         data-caption="Extensiones de mega volumen  que aportan densidad y profundidad, logrando un estilo llamativo y elegante.">
+    <div class="overlay"><i class="bi bi-arrows-fullscreen"></i></div>
+  </figure>
+</div>
+
+
+ <!-- Sección de Audio (controlada por botón flotante) -->
+<div class="media-card mb-5">
+  <h3 class="text-center text-secondary mb-2">Relájate con nuestra música</h3>
+  <p class="text-center text-muted mb-0">Toca el botón flotante 🎵 para reproducir/pausar.</p>
+
+  <!-- Audio sin controles; lo maneja el FAB -->
+  <audio id="bgAudio" preload="auto">
+    <source src="../Media/Melting - Kali Uchis.mp3" type="audio/mpeg">
+    Tu navegador no soporta la reproducción de audio.
+  </audio>
+</div>
+
+
+<!-- Sección de Video (vertical / TikTok) -->
+<div class="media-card">
+  <h3 class="text-center text-secondary mb-3">Conoce nuestros resultados</h3>
+
+  <!-- Wrapper con proporción y ancho máximo -->
+  <div class="ratio ratio-9x16 video-wrapper mx-auto">
+    <video controls playsinline preload="metadata" poster="../img/video-poster.jpg">
+      <source src="../Media/13 de agosto de 2025.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+</div>
+
+<!-- Modal Lightbox -->
+<div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content position-relative">
+      <div class="modal-body">
+        <img id="modalImage" src="" alt="Vista ampliada">
+      </div>
+      <div class="caption" id="modalCaption"> </div>
+      <button class="btn-nav btn-prev" type="button" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+      <button class="btn-nav btn-next" type="button" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>
+      <button type="button" class="btn-close position-absolute end-0 m-2" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Footer -->
+<footer class="pt-4 mt-5" style="background: linear-gradient(135deg, #fde2eb, #fef6f9); color:#444; font-size:0.9rem; width:100%;">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-start">
+
+      <!-- Logo + marca -->
+      <div class="col-md-4 mb-3 d-flex flex-column align-items-center align-items-md-start">
+        <img src="../img/logo.png" alt="Logo Lashes Love by María" 
+             class="rounded-circle shadow-sm mb-3"
+             style="width:90px; height:90px; object-fit:cover; border:3px solid #e58aaa;">
+        <h5 class="fw-bold mb-1" style="color:#b23c7e;">Lashes Love by María</h5>
+        <p class="small mb-0">Realzando tu belleza cada día</p>
+        <p class="small mb-0">Barrio El Triunfo, Paso Canoas</p>
+      </div>
+
+      <!-- Navegación -->
+      <div class="col-md-4 mb-3 text-center">
+        <h6 class="fw-bold mb-3" style="color:#b23c7e;">Navegación</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="index.html" class="text-decoration-none" style="color:#444;">Inicio</a></li>
+          <li><a href="servicios.html" class="text-decoration-none" style="color:#444;">Servicios</a></li>
+          <li><a href="galeria.html" class="text-decoration-none" style="color:#444;">Galería</a></li>
+          <li><a href="contacto.html" class="text-decoration-none" style="color:#444;">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto + redes -->
+      <div class="col-md-4 mb-3 text-center text-md-end">
+        <h6 class="fw-bold mb-3" style="color:#b23c7e;">Contáctanos</h6>
+        <p class="mb-1 small">Tel: +506 6245-6880</p>
+        <div>
+          <a href="https://www.facebook.com" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/50660000000" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Derechos -->
+    <div class="text-center py-3 mt-3" style="border-top:1px solid #ecc4d7; color:#666; font-size:0.8rem;">
+      <p class="mb-0">&copy; 2025 Lashes Love by María | Todos los derechos reservados</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<!-- Bootstrap JS (una sola vez) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- FAB Música (estilo WhatsApp) -->
+<button id="fabMusic"
+        class="fab-music"
+        aria-label="Reproducir música de la galería"
+        title="Reproducir música">
+  <i class="bi bi-music-note-beamed"></i>
+</button>
+
+
+
+
+
+
+<!-- Traducción (debe ir antes del puente de idioma) -->
+<script src="../js/Translate.js"></script>
+
+<!-- Tu lógica del formulario y puente del menú de idioma -->
+<script src="../js/main.js"></script>
+</body>
+</html>

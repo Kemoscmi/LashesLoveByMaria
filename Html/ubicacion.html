@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lashes Love by María</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<!-- NAVBAR NUEVO -->
+<nav class="navbar navbar-expand-lg navbar-light lashes-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand-tag d-flex align-items-center gap-2" href="index.html">
+      <img src="../img/logo.png" alt="Logo" class="logo-img"/>
+      <span class="brand-text">Lashes <span class="brand-accent">Love</span></span>
+    </a>
+
+    <button class="navbar-toggler shadow-none border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu"
+            aria-expanded="false" aria-label="Menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="servicios.html">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="galeria.html">Galería</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="acerca.html">Acerca</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="ubicacion.html">Ubicación</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="autor.html">Autor</a></li>
+
+        <!-- Idioma -->
+       <!-- Idioma (dropdown Bootstrap) -->
+<li class="nav-item dropdown language-menu ms-2">
+  <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button"
+     data-bs-toggle="dropdown" aria-expanded="false" title="Cambiar idioma">
+    <span class="me-1">Idioma:</span>
+    <span id="langCurrent">Español</span>
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown" style="min-width: 180px;">
+    <li><a class="dropdown-item" href="#" data-lang="es">🇪🇸 Español</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="en">🇬🇧 English</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="fr">🇫🇷 Français</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="de">🇩🇪 Deutsch</a></li>
+  </ul>
+</li>
+      </ul>
+    </div>
+  </div>
+
+</nav>
+  <style>
+    .mapa-container {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <!-- ===== Localízanos ===== -->
+    <section id="localizacion" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-4"> Nuestra ubicación</h2>
+  <p class="text-center mb-4">
+    Nos encontramos en <strong>Paso Canoas, El Triunfo, Corredores, Puntarenas</strong>.<br>
+    Te esperamos para consentirte como te lo merecés .
+  </p>
+            <div id="map" style="height: 500px;" class="shadow rounded"></div>
+            <p style="text-align: center; font-size: 30px;" id="distancia"></p>
+        </div>
+    </section>
+  <!--   Esto es del maps -->
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBbkrVzOamquiClPKVcJyGtcQoACeH0JIU&callback=initMap&v=weekly&solution_channel=GMP_CCS_geolocation_v2">
+        </script>
+
+
+
+<!-- Footer -->
+<footer class="pt-4 mt-5" style="background: linear-gradient(135deg, #fde2eb, #fef6f9); color:#444; font-size:0.9rem;">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-start">
+
+      <!-- Logo + marca -->
+      <div class="col-md-4 mb-3 d-flex flex-column align-items-center align-items-md-start">
+        <img src="../img/logo.png" alt="Logo Lashes Love by María" 
+             class="rounded-circle shadow-sm mb-3"
+             style="width:90px; height:90px; object-fit:cover; border:3px solid #e58aaa;">
+        <h5 class="fw-bold mb-1" style="color:#b23c7e;">Lashes Love by María</h5>
+        <p class="small mb-0">Realzando tu belleza cada día</p>
+        <p class="small mb-0">Barrio El Triunfo, Paso Canoas</p>
+      </div>
+
+      <!-- Navegación -->
+      <div class="col-md-4 mb-3 text-center">
+        <h6 class="fw-bold mb-3" style="color:#b23c7e;">Navegación</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="index.html" class="text-decoration-none" style="color:#444;">Inicio</a></li>
+          <li><a href="servicios.html" class="text-decoration-none" style="color:#444;">Servicios</a></li>
+          <li><a href="galeria.html" class="text-decoration-none" style="color:#444;">Galería</a></li>
+          <li><a href="contacto.html" class="text-decoration-none" style="color:#444;">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto + redes -->
+      <div class="col-md-4 mb-3 text-center text-md-end">
+        <h6 class="fw-bold mb-3" style="color:#b23c7e;">Contáctanos</h6>
+        <p class="mb-1 small">Tel: +506 6245-6880</p>
+        <div>
+          <a href="https://www.facebook.com" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/50660000000" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Derechos -->
+    <div class="text-center py-3 mt-3" style="border-top:1px solid #ecc4d7; color:#666; font-size:0.8rem;">
+      <p class="mb-0">&copy; 2025 Lashes Love by María | Todos los derechos reservados</p>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="../js/ApiGoogle.js"></script>
+  <!-- Bootstrap JS (una sola vez) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Traducción (debe ir antes del puente de idioma) -->
+<script src="../js/Translate.js"></script>
+
+<!-- Tu lógica del formulario y puente del menú de idioma -->
+<script src="../js/main.js"></script>
+</body>
+</html>

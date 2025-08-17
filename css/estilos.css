@@ -1,0 +1,526 @@
+/* ===== HERO mejorado ===== */
+.hero-wrap { position: relative; min-height: 70vh; }
+.carousel-img { width:100%; height: 70vh; object-fit: cover; object-position: center; }
+@media (max-width: 768px){ .carousel-img{ height: 56vh; } }
+
+.hero-overlay{
+  position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.35) 40%, rgba(0,0,0,.25) 70%, rgba(0,0,0,.5) 100%);
+  pointer-events:none;
+}
+
+.hero-content{
+  position:absolute; inset:0;
+  display:grid; place-items:center;
+  padding: 1rem;
+}
+
+
+
+/* Glassmorphism */
+.glass{
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+  max-width: 720px;
+}
+.hero-logo-img{
+  width: 96px; height: 96px; border-radius: 50%;
+  background: #fff; padding: 8px; object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0,0,0,.15);
+}
+
+/* ===== Franja de confianza ===== */
+.trust-strip{
+  background: linear-gradient(0deg, #fff 0%, #fff8fc 100%);
+  border-top: 1px solid #f6d6e8;
+  border-bottom: 1px solid #f6d6e8;
+}
+.trust-item{
+  display:flex; align-items:center; justify-content:center; gap:.6rem;
+  color:#b03277;
+}
+.trust-item i{ font-size: 1.3rem; }
+
+/* ===== Botón flotante WhatsApp ===== */
+.fab-whatsapp{
+  position: fixed; right: 18px; bottom: 18px;
+  width: 56px; height: 56px; border-radius: 50%;
+  display:flex; align-items:center; justify-content:center;
+  background: #25D366; color:#fff; font-size: 1.6rem;
+  box-shadow: 0 12px 24px rgba(37,211,102,.35);
+  z-index: 999;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.fab-whatsapp:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(37,211,102,.45);
+}
+
+/* ===== Botones marca ===== */
+.btn-pink{ background-color:#d63384; color:#fff; border:none; }
+.btn-pink:hover{ background-color:#a41e62; color:#fff; }
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff0f5;
+  color: #333;
+}
+
+.text-pink {
+  color: #d63384 !important;
+}
+
+.btn-pink {
+  background-color: #d63384;
+  color: white;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #a41e62;
+}
+
+.navbar-nav .nav-link {
+  color: #d63384 !important;
+  font-weight: 500;
+}
+
+
+/* Carrusel */
+.carousel-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+/* Hero */
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.custom-btn {
+  background-color: #f49dd0;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 360px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #e28ec2;
+}
+
+.icon-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  width: 40px;
+  height: 40px;
+}
+
+.icon-box i {
+  font-size: 1.4rem;
+  color: #d63384; /* CAMBIA ESTE COLOR */
+}
+
+@media (max-width: 768px) {
+  .custom-btn {
+    font-size: 0.95rem;
+    padding: 12px 16px;
+  }
+
+
+}
+
+
+
+
+.hero-logo {
+  display: flex;
+  justify-content: center;
+}
+
+.logo-hero {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  background-color: white;
+  padding: 5px;
+}
+
+
+.hero-logo-container {
+  position: relative;
+  z-index: 10;
+  margin-top: -50px;
+  text-align: center;
+}
+
+.hero-logo-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background-color: white;
+  padding: 8px;
+  margin-top: -60px;
+}
+
+.hero-title {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #d63384;
+  font-weight: bold;
+}
+
+
+
+/* Alineación de menú y espaciado en pantallas grandes */
+.navbar-nav .nav-link {
+  color: #d63384 !important;
+  font-weight: 500;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Espacio entre logo y menú (pantalla grande) */
+@media (min-width: 992px) {
+  .navbar .container {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+/* Ajustes para alinear perfectamente el logo y menú */
+.navbar {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+
+/* Centrar verticalmente los enlaces del menú */
+.navbar-nav .nav-link {
+  color: #d63384 !important;
+  font-weight: 500;
+  padding: 8px 15px;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+/* historia */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.historia-section h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+}
+
+.historia-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+/* Navbar logo */
+/* LOGO del navbar */
+.logo-img {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 3px rgba(0,0,0,0.1);
+  margin-right: 8px;
+}
+
+.logo-tag {
+  display: flex;
+  align-items: center;
+  padding: 4px 10px;
+}
+
+/* Texto al lado del logo */
+.brand-text {
+  font-size: 1.1rem;
+  color: #d63384;
+  margin-left: 5px;
+  font-weight: 600;
+}
+
+/* Enlaces del navbar */
+.navbar-nav .nav-link {
+  color: #d63384 !important;
+  font-weight: 500;
+  padding: 8px 15px;
+}
+
+/* Contenedor navbar */
+.navbar .container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}
+/* Estilo del Navbar */
+.navbar-nav .nav-link {
+  color: #d63384 !important;
+  font-weight: 500;
+  padding: 8px 15px;
+  transition: color 0.3s ease;  /* Suaviza el cambio de color al pasar el mouse */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #a41e62 !important; /* Color rosado más oscuro al hacer hover */
+}
+
+/* Logo en el navbar */
+.logo-img {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 3px rgba(0,0,0,0.1);
+  margin-right: 8px;
+}
+/* Hero buttons */
+.custom-btn {
+  background-color: #f49dd0;
+  color: white;
+  font-weight: 500;
+  padding: 14px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #e28ec2;
+  transform: scale(1.05); /* Efecto de aumento al pasar el mouse */
+}
+
+.icon-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  width: 40px;
+  height: 40px;
+}
+
+.icon-box i {
+  font-size: 1.4rem;
+  color: #d63384; /* Color rosado para los íconos */
+}
+
+
+/* ==== NAVBAR ELEGANTE LASHES ==== */
+.lashes-nav{
+  background: rgba(255,255,255,.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid #f6d6e8;
+  transition: box-shadow .25s ease, background .25s ease, border-color .25s ease;
+}
+.lashes-nav.scrolled{
+  background:#fff;
+  border-bottom-color: transparent;
+  box-shadow: 0 10px 30px rgba(208, 61, 128, .08);
+}
+
+/* Marca */
+.brand-text{
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.7rem;
+  line-height: 1;
+  color: #d63384;
+}
+.brand-accent{ color:#b03277; }
+
+/* Links */
+.lashes-nav .nav-link{
+  font-family: 'Poppins', sans-serif;
+  color: #b03277 !important;
+  font-weight: 500;
+  position: relative;
+  padding-top: .75rem;
+  padding-bottom: .75rem;
+}
+.lashes-nav .nav-link:hover{ color:#8d275f !important; }
+
+/* subrayado animado */
+.lashes-nav .nav-link::after{
+  content:"";
+  position:absolute; left:12px; right:12px; bottom:6px;
+  height:2px; background:#d63384; opacity:.6;
+  transform: scaleX(0); transform-origin:left;
+  transition: transform .25s ease;
+}
+.lashes-nav .nav-link:hover::after,
+.lashes-nav .nav-link.active::after{ transform: scaleX(1); }
+
+/* Botoncito idioma */
+.lashes-nav .nav-lang{
+  border:1px solid #f3bfd9;
+  color:#b03277 !important;
+  background: linear-gradient(0deg, #fff 0%, #fff8fc 100%);
+}
+.lashes-nav .nav-lang:hover{
+  border-color:#eaa3c9;
+  background:#fff;
+}
+
+/* Dropdown idioma */
+.lang-menu{
+  border:1px solid #f3d5e4;
+  border-radius:16px;
+}
+.lang-menu .dropdown-item{
+  border-radius:10px;
+  margin:4px 8px;
+  padding:.5rem .75rem;
+}
+.lang-menu .dropdown-item:hover{
+  background:#fde7f2;
+  color:#8d275f;
+}
+
+/* Logo en navbar */
+.logo-img{
+  height: 36px; width: 36px; border-radius: 50%;
+  object-fit: cover; background:#fff; padding:2px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+
+/* ===== Secciones nuevas ===== */
+.section-soft{
+  background: linear-gradient(0deg,#fff 0%,#fff8fc 100%);
+  border-top: 1px solid #f6d6e8;
+  border-bottom: 1px solid #f6d6e8;
+}
+
+.section-heading .h1{
+  font-family: 'Dancing Script', cursive;
+  color:#d63384;
+  font-size:2.1rem;
+}
+
+/* Cards de servicios */
+.feature-card{
+  border-radius:16px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.feature-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(0,0,0,.08);
+}
+.icon-badge{
+  width:48px;height:48px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  background: #fde7f2; color:#b03277; font-size:1.3rem;
+}
+.pill-list{ list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.4rem; }
+.pill-list li{
+  background:#fff; border:1px solid #f3d5e4; color:#8d275f;
+  padding:.25rem .6rem; border-radius:999px; font-size:.85rem;
+}
+
+/* Tira de resultados */
+.results-strip{
+  display:grid; grid-template-columns: repeat(6,1fr); gap:.75rem;
+}
+.results-strip img{
+  width:100%; height:170px; object-fit:cover; border-radius:14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+@media (max-width: 991px){ .results-strip{ grid-template-columns: repeat(3,1fr);} }
+@media (max-width: 576px){ .results-strip{ grid-template-columns: repeat(2,1fr);} }
+
+/* Testimonios */
+.testimonial{ max-width: 720px; border-radius:20px; }
+.testimonial blockquote{ font-size:1.05rem; line-height:1.7; }
+
+/* ===== CTA final refinado ===== */
+.cta-banner{
+  position: relative;
+  overflow: hidden;
+  padding: 0;                 /* el padding lo da .cta-content */
+  border-radius: 24px;
+  background: linear-gradient(135deg, #ff7ac9 0%, #d63384 45%, #a41e62 100%);
+  box-shadow: 0 28px 60px rgba(214,51,132,.22);
+}
+
+
+
+
+/* ==== AUTOR CARD ==== */
+.autor-card {
+  max-width: 600px;
+  margin: 4rem auto;
+  background-color: #fff0f5;
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+.autor-card:hover {
+  transform: translateY(-5px);
+}
+.autor-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #d17ca5;
+  margin-bottom: 1.5rem;
+}
+.autor-card h3 {
+  color: #d17ca5;
+  font-weight: 600;
+}
+.autor-card p {
+  margin-bottom: 0.7rem;
+  font-size: 16px;
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Servicios | Lashes Love by María</title>
+
+  <!-- Estilos y fuentes -->
+  <link rel="stylesheet" href="../css/servicios.css" />
+    <link rel="stylesheet" href="../css/estilos.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+<!-- NAVBAR NUEVO -->
+<nav class="navbar navbar-expand-lg navbar-light lashes-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand-tag d-flex align-items-center gap-2" href="index.html">
+      <img src="../img/logo.png" alt="Logo" class="logo-img"/>
+      <span class="brand-text">Lashes <span class="brand-accent">Love</span></span>
+    </a>
+
+    <button class="navbar-toggler shadow-none border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu"
+            aria-expanded="false" aria-label="Menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="servicios.html">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="galeria.html">Galería</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="acerca.html">Acerca</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="ubicacion.html">Ubicación</a></li>
+        <li class="nav-item"><a class="nav-link px-lg-3" href="autor.html">Autor</a></li>
+
+        <!-- Idioma -->
+    <!-- Idioma (dropdown Bootstrap) -->
+<!-- Idioma (dropdown Bootstrap) -->
+<li class="nav-item dropdown language-menu ms-2">
+  <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button"
+     data-bs-toggle="dropdown" aria-expanded="false" title="Cambiar idioma">
+    <span class="me-1">Idioma:</span>
+    <span id="langCurrent">Español</span>
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown" style="min-width: 180px;">
+    <li><a class="dropdown-item" href="#" data-lang="es">🇪🇸 Español</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="en">🇬🇧 English</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="fr">🇫🇷 Français</a></li>
+    <li><a class="dropdown-item" href="#" data-lang="de">🇩🇪 Deutsch</a></li>
+  </ul>
+</li>
+      </ul>
+    </div>
+  </div>
+
+
+</nav>
+
+<!-- Sección de Servicios con Acordeón -->
+<section class="py-5">
+  <div class="container">
+    <h1 class="titulo-seccion text-center mb-5">Nuestros Servicios</h1>
+
+    <!-- Campo de búsqueda -->
+    <div class="text-center">
+      <input type="text" class="search-input" id="searchInput" placeholder="¿Qué servicio buscas?" oninput="filterServices()">
+    </div>
+
+  
+    <!-- Acordeón de Servicios -->
+    <div class="accordion" id="serviciosAccordion">
+
+      <!-- Categoria: Pestañas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="pestanasHeading">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pestanas" aria-expanded="true" aria-controls="pestanas">
+            Pestañas
+          </button>
+        </h2>
+        <div id="pestanas" class="accordion-collapse collapse show" aria-labelledby="pestanasHeading" data-bs-parent="#serviciosAccordion">
+          <div class="accordion-body">
+            <div class="row g-4" id="pestanas-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria: Cejas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="cejasHeading">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cejas" aria-expanded="false" aria-controls="cejas">
+            Cejas
+          </button>
+        </h2>
+        <div id="cejas" class="accordion-collapse collapse" aria-labelledby="cejasHeading" data-bs-parent="#serviciosAccordion">
+          <div class="accordion-body">
+            <div class="row g-4" id="cejas-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria: Promociones -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="promosHeading">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#promos" aria-expanded="false" aria-controls="promos">
+            Promociones
+          </button>
+        </h2>
+        <div id="promos" class="accordion-collapse collapse" aria-labelledby="promosHeading" data-bs-parent="#serviciosAccordion">
+          <div class="accordion-body">
+            <div class="row g-4" id="promos-container"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Botón para agendar -->
+    <div class="text-center mt-5">
+      <a href="https://wa.me/50662456880" class="btn btn-pink btn-lg">
+        Agendar cita por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="pt-4 mt-5" style="background: linear-gradient(135deg, #fde2eb, #fef6f9); color:#444; font-size:0.9rem;">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-start">
+
+      <!-- Logo + marca -->
+      <div class="col-md-4 mb-3 d-flex flex-column align-items-center align-items-md-start">
+        <img src="../img/logo.png" alt="Logo Lashes Love by María" 
+             class="rounded-circle shadow-sm mb-3"
+             style="width:90px; height:90px; object-fit:cover; border:3px solid #e58aaa;">
+        <h5 class="fw-bold mb-1" style="color:#b23c7e;">Lashes Love by María</h5>
+        <p class="small mb-0">Realzando tu belleza cada día</p>
+        <p class="small mb-0">Barrio El Triunfo, Paso Canoas</p>
+      </div>
+
+      <!-- Navegación -->
+      <div class="col-md-4 mb-3 text-center">
+        <h6 class="fw-bold mb-3" style="color:#b23c7e;">Navegación</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="index.html" class="text-decoration-none" style="color:#444;">Inicio</a></li>
+          <li><a href="servicios.html" class="text-decoration-none" style="color:#444;">Servicios</a></li>
+          <li><a href="galeria.html" class="text-decoration-none" style="color:#444;">Galería</a></li>
+          <li><a href="contacto.html" class="text-decoration-none" style="color:#444;">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto + redes -->
+      <div class="col-md-4 mb-3 text-center text-md-end">
+        <h6 class="fw-bold mb-3" style="color:#b23c7e;">Contáctanos</h6>
+        <p class="mb-1 small">Tel: +506 6245-6880</p>
+        <div>
+          <a href="https://www.facebook.com" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/50660000000" target="_blank" class="me-2" style="color:#b23c7e; font-size:1.3rem;"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Derechos -->
+    <div class="text-center py-3 mt-3" style="border-top:1px solid #ecc4d7; color:#666; font-size:0.8rem;">
+      <p class="mb-0">&copy; 2025 Lashes Love by María | Todos los derechos reservados</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/Translate.js"></script>
+</body>
+</html>

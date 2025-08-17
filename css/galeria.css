@@ -1,0 +1,191 @@
+/* ===== Galería (página) ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Título */
+.titulo-seccion {
+  color: #d17ca5;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== Grid tipo masonry sin JS ===== */
+.gallery-grid {
+  columns: 1 320px;             /* mínimo 320px por columna */
+  column-gap: 1rem;
+}
+@media (min-width: 576px) { .gallery-grid { columns: 2 320px; } }
+@media (min-width: 992px) { .gallery-grid { columns: 3 320px; } }
+
+.gallery-item {
+  display: inline-block;         /* necesario para columns */
+  width: 100%;
+  margin: 0 0 1rem;
+  break-inside: avoid;           /* evita cortes feos */
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.gallery-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.10);
+}
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Overlay con icono fullscreen */
+.gallery-item .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.35) 100%);
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+.gallery-item:hover .overlay { opacity: 1; }
+.gallery-item .overlay i {
+  position: absolute;
+  right: .6rem;
+  bottom: .5rem;
+  color: #fff;
+  font-size: 1.25rem;
+  opacity: .9;
+}
+
+/* ===== Audio / Video ===== */
+.media-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+audio, video {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid #f3d5e4;
+}
+
+/* ===== Modal Lightbox ===== */
+#galleryModal .modal-content {
+  background: #0b0b0b;
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+}
+#galleryModal .modal-body {
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+#galleryModal img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  background: #000;
+}
+#galleryModal .caption {
+  padding: .75rem 1rem;
+  font-size: .95rem;
+  color: #f3d5e4;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+#galleryModal .btn-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  border: none;
+}
+#galleryModal .btn-prev { left: .75rem; }
+#galleryModal .btn-next { right: .75rem; }
+#galleryModal .btn-nav:hover { background: rgba(255,255,255,.22); }
+
+/* Evitar conflictos con estilos genéricos previos */
+.img-fluid { box-shadow: none; transform: none; }
+
+
+
+/* ===== Botón flotante de Música (estilo WhatsApp) ===== */
+.fab-music{
+  position: fixed;
+  right: 18px;
+  bottom: 88px;            /* un poco más arriba para no chocar con otros FABs */
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: #d63384;     /* rosa marca */
+  color:#fff;
+  font-size: 1.6rem;
+  box-shadow: 0 12px 24px rgba(214,51,132,.35);
+  z-index: 999;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.fab-music:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(214,51,132,.45);
+  background: #a41e62;
+}
+
+/* Pulso cuando está reproduciendo */
+.fab-music.is-playing{
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse{
+  0%   { box-shadow: 0 0 0 0 rgba(214,51,132,.45); }
+  70%  { box-shadow: 0 0 0 14px rgba(214,51,132,0); }
+  100% { box-shadow: 0 0 0 0 rgba(214,51,132,0); }
+}
+
+
+/* Miniaturas uniformes en masonry */
+.gallery-item img {
+  width: 100%;
+  height: 280px;         /* altura consistente */
+  object-fit: cover;     /* recorta sin deformar */
+  object-position: center;
+}
+
+/* Video vertical más pequeño y centrado */
+.video-wrapper { 
+  max-width: 360px;           /* móvil y pantallas chicas */
+}
+@media (min-width: 576px) { 
+  .video-wrapper { max-width: 420px; }   /* tablets */
+}
+@media (min-width: 992px) { 
+  .video-wrapper { max-width: 480px; }   /* desktop */
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: 2px solid #f3d5e4;
+  object-fit: cover;          /* “cover” llena el cuadro; usa "contain" si NO quieres recorte */
+}
+
+/* Ratio vertical 9:16 para Bootstrap */
+.ratio-9x16 { 
+  --bs-aspect-ratio: calc(16 / 9 * 100%);  /* 177.777...% */
+}
+
+/* Deja pasar el click al <img> aunque el overlay esté encima */
+.gallery-item .overlay { pointer-events: none; }
+
+/* Señal visual de “zoom” */
+.gallery-item img { cursor: zoom-in; }

@@ -1,0 +1,309 @@
+  body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .titulo-seccion {
+      color: #d17ca5;
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-category {
+      display: flex;
+      gap: 2rem;
+      justify-content: flex-start;
+      margin-bottom: 3rem;
+    }
+
+    .service-category button {
+      font-size: 1.1rem;
+      background-color: #f7f7f7;
+      padding: 10px 30px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .service-category button:hover {
+      background-color: #d17ca5;
+      color: white;
+    }
+
+    .card {
+      border: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-body {
+      background-color: #fff;
+      padding: 3rem;
+      border-radius: 15px;
+    }
+
+    .card-title {
+      font-size: 1.8rem;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .card-text {
+      color: #6c757d;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .card-icon {
+      font-size: 3rem;
+      color: #d63384;
+    }
+
+    .card-price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #d17ca5;
+    }
+
+    .btn-pink {
+      background-color: #d63384;
+      color: white;
+      padding: 12px 30px;
+      font-size: 1.1rem;
+      border-radius: 50px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-pink:hover {
+      background-color: #b42d6f;
+    }
+
+    footer {
+      background-color: #fff;
+      color: #6c757d;
+      border-top: 1px solid #ddd;
+      padding: 15px;
+    }
+
+    /* Estilo para el campo de búsqueda */
+    .search-input {
+      width: 100%;
+      padding: 12px 20px;
+      font-size: 1.1rem;
+      border-radius: 25px;
+      border: 1px solid #ddd;
+      margin-bottom: 2rem;
+    }
+
+    /* Adaptar a dispositivos más pequeños */
+    @media (max-width: 768px) {
+      .service-category {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    /* ===== Acordeón marca Lashes Love ===== */
+.accordion-item {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  margin-bottom: 16px;
+}
+
+.accordion-button {
+  background: linear-gradient(0deg, #fde7f2 0%, #fff 100%);
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  color: #b03277;
+  border: none;
+  box-shadow: none !important; /* quita sombra fea de Bootstrap */
+  transition: background .25s ease, color .25s ease;
+}
+
+.accordion-button:not(.collapsed) {
+  background: #fde7f2;
+  color: #8d275f;
+}
+
+.accordion-button:hover {
+  background: #fbd6ea;
+  color: #8d275f;
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 4px rgba(209, 124, 165, .2);
+}
+
+/* Chevron animado */
+.accordion-button::after {
+  filter: hue-rotate(320deg) saturate(120%);
+  transition: transform .25s ease, opacity .25s ease;
+  opacity: .75;
+}
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(-180deg);
+  opacity: 1;
+}
+
+/* Cuerpo del acordeón */
+.accordion-body {
+  background: #fff;
+  padding: 1.25rem 1.25rem 1.5rem;
+}
+
+/* Grilla de cards dentro del acordeón */
+#pestanas-container .card,
+#cejas-container .card,
+#promos-container .card {
+  border-radius: 16px;
+}
+
+/* Ajuste responsivo de separación entre items */
+@media (max-width: 576px) {
+  .accordion-item {
+    border-radius: 14px;
+    margin-bottom: 12px;
+  }
+}
+
+
+
+
+/* ===== Galería (página) ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.titulo-seccion {
+  color: #d17ca5;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Grid responsivo tipo masonry suave (sin JS) */
+.gallery-grid {
+  columns: 1 320px;         /* min 320px, aumenta columnas automáticamente */
+  column-gap: 1rem;
+}
+@media (min-width: 576px) { .gallery-grid { columns: 2 320px; } }
+@media (min-width: 992px) { .gallery-grid { columns: 3 320px; } }
+
+.gallery-item {
+  display: inline-block;     /* necesario para columns */
+  width: 100%;
+  margin: 0 0 1rem;
+  break-inside: avoid;       /* evita cortes feos */
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+  background: #fff;
+}
+.gallery-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.10);
+}
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Overlay sutil con icono */
+.gallery-item .overlay {
+  position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.35) 100%);
+  opacity: 0; transition: opacity .25s ease;
+}
+.gallery-item:hover .overlay { opacity: 1; }
+.gallery-item .overlay i {
+  position: absolute; right: .6rem; bottom: .5rem;
+  color: #fff; font-size: 1.25rem; opacity: .9;
+}
+
+/* Audio / Video tarjetas */
+.media-card {
+  background:#fff; border-radius:16px; padding:1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+audio, video {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid #f3d5e4;
+}
+
+/* Modal (lightbox) */
+#galleryModal .modal-content {
+  background: #0b0b0b;
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+}
+#galleryModal .modal-body {
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+#galleryModal img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  background: #000;
+}
+#galleryModal .caption {
+  padding: .75rem 1rem;
+  font-size: .95rem;
+  color: #f3d5e4;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+#galleryModal .btn-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,255,255,.12); color: #fff; border: none;
+}
+#galleryModal .btn-prev { left: .75rem; }
+#galleryModal .btn-next { right: .75rem; }
+#galleryModal .btn-nav:hover { background: rgba(255,255,255,.22); }
+
+
+
+/* Imagen superior de la card */
+.card-img-top {
+  width: 100%;
+  height: 220px;         /* ajusta la altura fija para que todas tengan mismo tamaño */
+  object-fit: cover;     /* recorta proporcionalmente sin deformar */
+  object-position: center; /* centra la imagen */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+/* Contenido de la card un poquito más compacto si hay imagen */
+.card-body {
+  padding: 1.25rem 1.25rem 1.5rem;
+}
+
+/* Etiqueta precio superpuesta, opcional */
+.badge-price {
+  position: absolute;
+  right: .75rem;
+  bottom: .75rem;
+  background: rgba(214, 51, 132, .92);
+  color: #fff;
+  border-radius: 999px;
+  padding: .35rem .65rem;
+  font-weight: 600;
+  font-size: .9rem;
+}
