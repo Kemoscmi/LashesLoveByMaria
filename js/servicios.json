@@ -3,58 +3,58 @@
     "nombre": "Full set - Clásicas",
     "duracion": "2 hrs",
     "precio": 18000,
-      "img": "../img/Clásicas.jpg"
+      "img": "img/Clásicas.jpg"
   },
   {
     "nombre": "Full Set - Fibras Tecnológicas",
     "duracion": "2 hrs",
     "precio": 20000,
-      "img": "../img/Fibras.jpg"
+      "img": "img/Fibras.jpg"
   },
   
   {
     "nombre": "Full Set - Mega Volumen",
     "duracion": "2 hrs",
     "precio": 25000,
-      "img": "../img/MegaVolumen.jpg"
+      "img": "img/MegaVolumen.jpg"
 
   },
   {
     "nombre": "Full Set - Mega Volumen Tecnológico",
     "duracion": "2 hrs",
     "precio": 25000,
-      "img": "../img/MegaVolumenTecnológico.jpg"
+      "img": "img/MegaVolumenTecnológico.jpg"
   },
   {
     "nombre": "Full Set - Volumen Medio",
     "duracion": "2 hrs",
     "precio": 20000,
-      "img": "../img/VolumenMedio.jpg"
+      "img": "img/VolumenMedio.jpg"
   },
   {
     "nombre": "Lifting De Pestañas",
     "duracion": "2 hrs",
     "precio": 15000,
-      "img": "../img/LiftingDePestañas.jpg"
+      "img": "img/LiftingDePestañas.jpg"
   },
  
   {
     "nombre": "Set Clásico + Efecto Wizpy",
     "duracion": "2 hrs",
     "precio": 18000,
-      "img": "../img/Clásico+EfectoWizpy.jpg"
+      "img": "img/Clásico+EfectoWizpy.jpg"
   },
   {
     "nombre": "Set Mega Volumen + Efecto Wizpy",
     "duracion": "3 hrs",
     "precio": 28000,
-      "img": "../img/MegaVolumen+Efecto Wizpy.jpg"
+      "img": "img/MegaVolumen+Efecto Wizpy.jpg"
   },
   {
     "nombre": "Set Volumen + Efecto Wizpy",
     "duracion": "2 hrs",
     "precio": 23000,
-      "img": "../img/Volumen+EfectoWizpy.jpg"
+      "img": "img/Volumen+EfectoWizpy.jpg"
   },
 
 
@@ -62,25 +62,25 @@
     "nombre": "Diseño De Cejas (con o sin henna)",
     "duracion": "40 min",
     "precio": 3000,
-        "img": "../img/DiseñoDeCejas.jpg"
+        "img": "img/DiseñoDeCejas.jpg"
   },
   {
     "nombre": "Laminado De Cejas(con o sin henna)",
     "duracion": "1 hrs",
     "precio": 5000,
-          "img": "../img/LaminadoDeCejas.jpg"
+          "img": "img/LaminadoDeCejas.jpg"
   }
   ,
 {
       "nombre": "🌸 Promocion Descuento día de la madre",
       "descripcion": "20% de descuento para mamá.",
       "precio": "20% de descuento",
-      "img": "../img/promomadre.jpg"
+      "img": "img/promomadre.jpg"
     },
     {
       "nombre": "🌸 Promocion de Paquete Vanity",
       "descripcion": "Set especial de productos Vanity para el cuidado y mantenimiento de tus pestañas, con un 15% de descuento durante tu cumpleaños (presentando cédula)..",
       "precio": "15% de descuento",
-      "img": "../img/paquetevanity.jpg"
+      "img": "img/paquetevanity.jpg"
     }
   ]

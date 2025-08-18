@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const servicioQS = params.get('servicio'); // puede venir URL-encoded
 
   // Carga JSON y construye las opciones
-  fetch('../js/servicios.json')
+fetch('/LashesLoveByMaria/js/servicios.json')
     .then(r => r.json())
     .then(lista => {
       // Limpia opciones actuales dejando el placeholder
@@ -129,23 +129,23 @@ document.addEventListener('DOMContentLoaded', () => {
   const searchInput       = document.getElementById('searchInput');
 
 // Render de tarjetas desde JSON (con imagen)
-fetch('../js/servicios.json')
+fetch('js/servicios.json')
   .then(r => r.json())
   .then(data => {
     // Fallbacks si el JSON no trae "img"
     const FALLBACKS = [
-      { test: /ceja|cejas/i,               src: "../img/servicios/_fb-cejas.jpg" },
-      { test: /lift|lifting/i,             src: "../img/servicios/_fb-lift.jpg" },
-      { test: /promo/i,                    src: "../img/servicios/_fb-promo.jpg" },
-      { test: /mega|volumen/i,             src: "../img/servicios/_fb-volumen.jpg" },
-      { test: /cl[aá]sica|cl[aá]sicas/i,   src: "../img/servicios/_fb-clasicas.jpg" },
-      { test: /.*/,                        src: "../img/servicios/_fb-pestanas.jpg" }
+      { test: /ceja|cejas/i,               src: "img/servicios/_fb-cejas.jpg" },
+      { test: /lift|lifting/i,             src: "img/servicios/_fb-lift.jpg" },
+      { test: /promo/i,                    src: "img/servicios/_fb-promo.jpg" },
+      { test: /mega|volumen/i,             src: "img/servicios/_fb-volumen.jpg" },
+      { test: /cl[aá]sica|cl[aá]sicas/i,   src: "img/servicios/_fb-clasicas.jpg" },
+      { test: /.*/,                        src: "img/servicios/_fb-pestanas.jpg" }
     ];
     const pickImage = (serv) => {
       if (serv.img) return serv.img;
       const n = serv.nombre || '';
       for (const f of FALLBACKS) { if (f.test.test(n)) return f.src; }
-      return "../img/servicios/_fb-pestanas.jpg";
+      return "img/servicios/_fb-pestanas.jpg";
     };
 
     data.forEach(servicio => {
